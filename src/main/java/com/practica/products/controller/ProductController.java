@@ -14,7 +14,7 @@ import java.util.List;
 
 @RestController
 @Controller
-@RequestMapping("/product")
+@RequestMapping("/products")
 public class ProductController {
 
     @Autowired
