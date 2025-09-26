@@ -27,6 +27,7 @@ public class Product {
     @Column(name = "price")
     private Double price;
 
+
     @Column(name = "stock")
     private Integer stock;
 
